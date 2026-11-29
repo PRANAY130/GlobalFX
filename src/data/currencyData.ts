@@ -1,4 +1,4 @@
-// Generated on 2026-11-28 16:39:08 UTC
+// Generated on 2026-11-29 06:04:05 UTC
 // This file contains exchange rates for various currencies relative to INR, along with their corresponding countries.
 
 export interface CurrencyData {
@@ -120,7 +120,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "NIO", country: "Nicaragua", rate: 0.3685 },
   { code: "NOK", country: "Norway", rate: 0.0980 },
   { code: "NPR", country: "Nepal", rate: 1.4909 },
-  { code: "NZD", country: "New Zealand", rate: 0.0183 },
+  { code: "NZD", country: "New Zealand", rate: 0.0182 },
   { code: "OMR", country: "Oman", rate: 0.0038 },
   { code: "PAB", country: "Panama", rate: 0.0100 },
   { code: "PEN", country: "Peru", rate: 0.0347 },
@@ -132,7 +132,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "QAR", country: "Qatar", rate: 0.0365 },
   { code: "RON", country: "Romania", rate: 0.0488 },
   { code: "RSD", country: "Serbia", rate: 1.0745 },
-  { code: "RUB", country: "Russia", rate: 0.8169 },
+  { code: "RUB", country: "Russia", rate: 0.8224 },
   { code: "RWF", country: "Rwanda", rate: 14.8025 },
   { code: "SAR", country: "Saudi Arabia", rate: 0.0375 },
   { code: "SBD", country: "Solomon Islands", rate: 0.0818 },
@@ -183,4 +183,4 @@ export const exchangeRates: CurrencyData[] = [
   { code: "ZWL", country: "Zimbabwe", rate: 3.2200 },
 ];
 
-export const lastUpdated = "2026-11-28 16:39:08 UTC";
+export const lastUpdated = "2026-11-29 06:04:05 UTC";
