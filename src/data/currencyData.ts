@@ -1,4 +1,4 @@
-// Generated on 2026-12-05 16:51:05 UTC
+// Generated on 2026-12-06 06:16:05 UTC
 // This file contains exchange rates for various currencies relative to INR, along with their corresponding countries.
 
 export interface CurrencyData {
@@ -51,7 +51,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "DJF", country: "Djibouti", rate: 1.7762 },
   { code: "DKK", country: "Denmark", rate: 0.0690 },
   { code: "DOP", country: "Dominican Republic", rate: 0.6137 },
-  { code: "DZD", country: "Algeria", rate: 1.3878 },
+  { code: "DZD", country: "Algeria", rate: 1.3871 },
   { code: "EGP", country: "Egypt", rate: 0.5389 },
   { code: "ERN", country: "Eritrea", rate: 0.1500 },
   { code: "ETB", country: "Ethiopia", rate: 1.6412 },
@@ -67,7 +67,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "GNF", country: "Guinea", rate: 88.4663 },
   { code: "GTQ", country: "Guatemala", rate: 0.0764 },
   { code: "GYD", country: "Guyana", rate: 2.0870 },
-  { code: "HKD", country: "Hong Kong", rate: 0.0783 },
+  { code: "HKD", country: "Hong Kong", rate: 0.0784 },
   { code: "HNL", country: "Honduras", rate: 0.2681 },
   { code: "HRK", country: "Croatia", rate: 0.0683 },
   { code: "HTG", country: "Haiti", rate: 1.3079 },
@@ -88,7 +88,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "KHR", country: "Cambodia", rate: 40.6332 },
   { code: "KMF", country: "Comoros", rate: 4.5500 },
   { code: "KPW", country: "North Korea", rate: 9.0000 },
-  { code: "KRW", country: "South Korea", rate: 13.1749 },
+  { code: "KRW", country: "South Korea", rate: 13.1822 },
   { code: "KWD", country: "Kuwait", rate: 0.0031 },
   { code: "KYD", country: "Cayman Islands", rate: 0.0083 },
   { code: "KZT", country: "Kazakhstan", rate: 4.5720 },
@@ -132,9 +132,9 @@ export const exchangeRates: CurrencyData[] = [
   { code: "QAR", country: "Qatar", rate: 0.0364 },
   { code: "RON", country: "Romania", rate: 0.0494 },
   { code: "RSD", country: "Serbia", rate: 1.0859 },
-  { code: "RUB", country: "Russia", rate: 0.8336 },
+  { code: "RUB", country: "Russia", rate: 0.8293 },
   { code: "RWF", country: "Rwanda", rate: 14.7727 },
-  { code: "SAR", country: "Saudi Arabia", rate: 0.0376 },
+  { code: "SAR", country: "Saudi Arabia", rate: 0.0375 },
   { code: "SBD", country: "Solomon Islands", rate: 0.0818 },
   { code: "SCR", country: "Seychelles", rate: 0.1382 },
   { code: "SDG", country: "Sudan", rate: 6.0150 },
@@ -177,10 +177,10 @@ export const exchangeRates: CurrencyData[] = [
   { code: "XOF", country: "West African CFA Franc (XOF)", rate: 6.0555 },
   { code: "XPF", country: "CFP Franc", rate: 1.1008 },
   { code: "YER", country: "Yemen", rate: 2.3655 },
-  { code: "ZAR", country: "South Africa", rate: 0.1747 },
+  { code: "ZAR", country: "South Africa", rate: 0.1745 },
   { code: "ZMK", country: "Zambia (Old Currency)", rate: 90.0120 },
   { code: "ZMW", country: "Zambia", rate: 0.2110 },
   { code: "ZWL", country: "Zimbabwe", rate: 3.2200 },
 ];
 
-export const lastUpdated = "2026-12-05 16:51:05 UTC";
+export const lastUpdated = "2026-12-06 06:16:05 UTC";
