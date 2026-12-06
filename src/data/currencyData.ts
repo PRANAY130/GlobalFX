@@ -1,4 +1,4 @@
-// Generated on 2026-12-06 06:16:05 UTC
+// Generated on 2026-12-06 16:51:08 UTC
 // This file contains exchange rates for various currencies relative to INR, along with their corresponding countries.
 
 export interface CurrencyData {
@@ -88,7 +88,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "KHR", country: "Cambodia", rate: 40.6332 },
   { code: "KMF", country: "Comoros", rate: 4.5500 },
   { code: "KPW", country: "North Korea", rate: 9.0000 },
-  { code: "KRW", country: "South Korea", rate: 13.1822 },
+  { code: "KRW", country: "South Korea", rate: 13.1749 },
   { code: "KWD", country: "Kuwait", rate: 0.0031 },
   { code: "KYD", country: "Cayman Islands", rate: 0.0083 },
   { code: "KZT", country: "Kazakhstan", rate: 4.5720 },
@@ -104,8 +104,8 @@ export const exchangeRates: CurrencyData[] = [
   { code: "MDL", country: "Moldova", rate: 0.1860 },
   { code: "MGA", country: "Madagascar", rate: 45.7008 },
   { code: "MKD", country: "North Macedonia", rate: 0.5682 },
-  { code: "MMK", country: "Myanmar (Burma)", rate: 20.9985 },
-  { code: "MNT", country: "Mongolia", rate: 36.1545 },
+  { code: "MMK", country: "Myanmar (Burma)", rate: 20.9944 },
+  { code: "MNT", country: "Mongolia", rate: 36.1441 },
   { code: "MOP", country: "Macau", rate: 0.0805 },
   { code: "MRU", country: "Mauritania", rate: 0.4086 },
   { code: "MUR", country: "Mauritius", rate: 0.4667 },
@@ -166,7 +166,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "UZS", country: "Uzbekistan", rate: 120.4505 },
   { code: "VES", country: "Unknown Country", rate: 9.3431 },
   { code: "VND", country: "Vietnam", rate: 260.8900 },
-  { code: "VUV", country: "Vanuatu", rate: 1.2225 },
+  { code: "VUV", country: "Vanuatu", rate: 1.2192 },
   { code: "WST", country: "Samoa", rate: 0.0285 },
   { code: "XAF", country: "Unknown Country", rate: 6.0555 },
   { code: "XAG", country: "Unknown Country", rate: 0.0002 },
@@ -183,4 +183,4 @@ export const exchangeRates: CurrencyData[] = [
   { code: "ZWL", country: "Zimbabwe", rate: 3.2200 },
 ];
 
-export const lastUpdated = "2026-12-06 06:16:05 UTC";
+export const lastUpdated = "2026-12-06 16:51:08 UTC";
