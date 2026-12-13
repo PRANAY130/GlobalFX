@@ -1,4 +1,4 @@
-// Generated on 2026-12-12 23:44:05 UTC
+// Generated on 2026-12-13 12:03:06 UTC
 // This file contains exchange rates for various currencies relative to INR, along with their corresponding countries.
 
 export interface CurrencyData {
@@ -21,7 +21,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "BAM", country: "Bosnia and Herzegovina", rate: 0.0181 },
   { code: "BBD", country: "Barbados", rate: 0.0201 },
   { code: "BDT", country: "Bangladesh", rate: 1.2491 },
-  { code: "BGN", country: "Bulgaria", rate: 0.0177 },
+  { code: "BGN", country: "Bulgaria", rate: 0.0181 },
   { code: "BHD", country: "Bahrain", rate: 0.0038 },
   { code: "BIF", country: "Burundi", rate: 30.1988 },
   { code: "BMD", country: "Bermuda", rate: 0.0100 },
@@ -69,7 +69,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "GYD", country: "Guyana", rate: 2.1011 },
   { code: "HKD", country: "Hong Kong", rate: 0.0783 },
   { code: "HNL", country: "Honduras", rate: 0.2696 },
-  { code: "HRK", country: "Croatia", rate: 0.0683 },
+  { code: "HRK", country: "Croatia", rate: 0.0699 },
   { code: "HTG", country: "Haiti", rate: 1.3167 },
   { code: "HUF", country: "Hungary", rate: 3.4113 },
   { code: "IDR", country: "Indonesia", rate: 184.0745 },
@@ -104,8 +104,8 @@ export const exchangeRates: CurrencyData[] = [
   { code: "MDL", country: "Moldova", rate: 0.1850 },
   { code: "MGA", country: "Madagascar", rate: 46.1645 },
   { code: "MKD", country: "North Macedonia", rate: 0.5710 },
-  { code: "MMK", country: "Myanmar (Burma)", rate: 20.9955 },
-  { code: "MNT", country: "Mongolia", rate: 36.1964 },
+  { code: "MMK", country: "Myanmar (Burma)", rate: 20.9993 },
+  { code: "MNT", country: "Mongolia", rate: 36.2028 },
   { code: "MOP", country: "Macau", rate: 0.0809 },
   { code: "MRU", country: "Mauritania", rate: 0.4112 },
   { code: "MUR", country: "Mauritius", rate: 0.4690 },
@@ -166,7 +166,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "UZS", country: "Uzbekistan", rate: 121.8633 },
   { code: "VES", country: "Unknown Country", rate: 9.3815 },
   { code: "VND", country: "Vietnam", rate: 260.8750 },
-  { code: "VUV", country: "Vanuatu", rate: 1.2181 },
+  { code: "VUV", country: "Vanuatu", rate: 1.2256 },
   { code: "WST", country: "Samoa", rate: 0.0285 },
   { code: "XAF", country: "Unknown Country", rate: 6.0810 },
   { code: "XAG", country: "Unknown Country", rate: 0.0002 },
@@ -183,4 +183,4 @@ export const exchangeRates: CurrencyData[] = [
   { code: "ZWL", country: "Zimbabwe", rate: 3.2200 },
 ];
 
-export const lastUpdated = "2026-12-12 23:44:05 UTC";
+export const lastUpdated = "2026-12-13 12:03:06 UTC";
