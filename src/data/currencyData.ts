@@ -1,4 +1,4 @@
-// Generated on 2026-12-17 14:43:10 UTC
+// Generated on 2026-12-17 19:19:41 UTC
 // This file contains exchange rates for various currencies relative to INR, along with their corresponding countries.
 
 export interface CurrencyData {
@@ -177,9 +177,9 @@ export const exchangeRates: CurrencyData[] = [
   { code: "XPF", country: "CFP Franc", rate: 1.1171 },
   { code: "YER", country: "Yemen", rate: 2.3655 },
   { code: "ZAR", country: "South Africa", rate: 0.1767 },
-  { code: "ZMK", country: "Zambia (Old Currency)", rate: 90.0116 },
+  { code: "ZMK", country: "Zambia (Old Currency)", rate: 90.0120 },
   { code: "ZMW", country: "Zambia", rate: 0.2190 },
   { code: "ZWL", country: "Zimbabwe", rate: 3.2200 },
 ];
 
-export const lastUpdated = "2026-12-17 14:43:10 UTC";
+export const lastUpdated = "2026-12-17 19:19:41 UTC";
