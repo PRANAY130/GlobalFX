@@ -1,4 +1,4 @@
-// Generated on 2026-12-17 19:19:41 UTC
+// Generated on 2026-12-18 02:18:02 UTC
 // This file contains exchange rates for various currencies relative to INR, along with their corresponding countries.
 
 export interface CurrencyData {
@@ -182,4 +182,4 @@ export const exchangeRates: CurrencyData[] = [
   { code: "ZWL", country: "Zimbabwe", rate: 3.2200 },
 ];
 
-export const lastUpdated = "2026-12-17 19:19:41 UTC";
+export const lastUpdated = "2026-12-18 02:18:02 UTC";
