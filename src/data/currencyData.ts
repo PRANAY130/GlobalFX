@@ -1,4 +1,4 @@
-// Generated on 2026-12-19 13:53:05 UTC
+// Generated on 2026-12-19 19:34:05 UTC
 // This file contains exchange rates for various currencies relative to INR, along with their corresponding countries.
 
 export interface CurrencyData {
@@ -14,7 +14,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "AMD", country: "Armenia", rate: 3.5951 },
   { code: "ANG", country: "Netherlands Antilles", rate: 0.0179 },
   { code: "AOA", country: "Angola", rate: 9.1800 },
-  { code: "ARS", country: "Argentina", rate: 16.2892 },
+  { code: "ARS", country: "Argentina", rate: 16.2513 },
   { code: "AUD", country: "Australia", rate: 0.0154 },
   { code: "AWG", country: "Aruba", rate: 0.0180 },
   { code: "AZN", country: "Azerbaijan", rate: 0.0170 },
@@ -42,7 +42,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "CLP", country: "Chile", rate: 10.1580 },
   { code: "CNH", country: "China (Offshore Yuan)", rate: 0.0671 },
   { code: "CNY", country: "China", rate: 0.0671 },
-  { code: "COP", country: "Colombia", rate: 34.3827 },
+  { code: "COP", country: "Colombia", rate: 34.7075 },
   { code: "CRC", country: "Costa Rica", rate: 4.4307 },
   { code: "CUC", country: "Cuba (Convertible Peso)", rate: 0.0100 },
   { code: "CUP", country: "Cuba", rate: 0.2408 },
@@ -52,7 +52,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "DKK", country: "Denmark", rate: 0.0701 },
   { code: "DOP", country: "Dominican Republic", rate: 0.6164 },
   { code: "DZD", country: "Algeria", rate: 1.4061 },
-  { code: "EGP", country: "Egypt", rate: 0.5429 },
+  { code: "EGP", country: "Egypt", rate: 0.5433 },
   { code: "ERN", country: "Eritrea", rate: 0.1500 },
   { code: "ETB", country: "Ethiopia", rate: 1.6242 },
   { code: "EUR", country: "European Union", rate: 0.0094 },
@@ -131,8 +131,8 @@ export const exchangeRates: CurrencyData[] = [
   { code: "PYG", country: "Paraguay", rate: 62.8542 },
   { code: "QAR", country: "Qatar", rate: 0.0366 },
   { code: "RON", country: "Romania", rate: 0.0501 },
-  { code: "RSD", country: "Serbia", rate: 1.1000 },
-  { code: "RUB", country: "Russia", rate: 0.8323 },
+  { code: "RSD", country: "Serbia", rate: 1.1029 },
+  { code: "RUB", country: "Russia", rate: 0.8351 },
   { code: "RWF", country: "Rwanda", rate: 14.8396 },
   { code: "SAR", country: "Saudi Arabia", rate: 0.0375 },
   { code: "SBD", country: "Solomon Islands", rate: 0.0814 },
@@ -162,7 +162,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "TZS", country: "Tanzania", rate: 27.8469 },
   { code: "UAH", country: "Ukraine", rate: 0.4541 },
   { code: "UGX", country: "Uganda", rate: 43.3984 },
-  { code: "UYU", country: "Uruguay", rate: 0.4178 },
+  { code: "UYU", country: "Uruguay", rate: 0.4192 },
   { code: "UZS", country: "Uzbekistan", rate: 122.0552 },
   { code: "VES", country: "Unknown Country", rate: 9.3875 },
   { code: "VND", country: "Vietnam", rate: 260.4750 },
@@ -183,4 +183,4 @@ export const exchangeRates: CurrencyData[] = [
   { code: "ZWL", country: "Zimbabwe", rate: 3.2200 },
 ];
 
-export const lastUpdated = "2026-12-19 13:53:05 UTC";
+export const lastUpdated = "2026-12-19 19:34:05 UTC";
