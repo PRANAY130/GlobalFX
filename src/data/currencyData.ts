@@ -1,4 +1,4 @@
-// Generated on 2026-12-19 19:34:05 UTC
+// Generated on 2026-12-20 03:57:08 UTC
 // This file contains exchange rates for various currencies relative to INR, along with their corresponding countries.
 
 export interface CurrencyData {
@@ -104,8 +104,8 @@ export const exchangeRates: CurrencyData[] = [
   { code: "MDL", country: "Moldova", rate: 0.1867 },
   { code: "MGA", country: "Madagascar", rate: 46.3960 },
   { code: "MKD", country: "North Macedonia", rate: 0.5771 },
-  { code: "MMK", country: "Myanmar (Burma)", rate: 20.9946 },
-  { code: "MNT", country: "Mongolia", rate: 36.2205 },
+  { code: "MMK", country: "Myanmar (Burma)", rate: 21.0011 },
+  { code: "MNT", country: "Mongolia", rate: 36.2230 },
   { code: "MOP", country: "Macau", rate: 0.0810 },
   { code: "MRU", country: "Mauritania", rate: 0.4119 },
   { code: "MUR", country: "Mauritius", rate: 0.4720 },
@@ -145,7 +145,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "SLL", country: "Sierra Leone (Old Currency)", rate: 209.6950 },
   { code: "SOS", country: "Somalia", rate: 5.7346 },
   { code: "SRD", country: "Suriname", rate: 0.3762 },
-  { code: "SSP", country: "Unknown Country", rate: 60.4445 },
+  { code: "SSP", country: "Unknown Country", rate: 60.4713 },
   { code: "STD", country: "São Tomé and Príncipe", rate: 206.9798 },
   { code: "STN", country: "Unknown Country", rate: 0.2295 },
   { code: "SVC", country: "El Salvador", rate: 0.0878 },
@@ -166,8 +166,8 @@ export const exchangeRates: CurrencyData[] = [
   { code: "UZS", country: "Uzbekistan", rate: 122.0552 },
   { code: "VES", country: "Unknown Country", rate: 9.3875 },
   { code: "VND", country: "Vietnam", rate: 260.4750 },
-  { code: "VUV", country: "Vanuatu", rate: 1.2285 },
-  { code: "WST", country: "Samoa", rate: 0.0285 },
+  { code: "VUV", country: "Vanuatu", rate: 1.2319 },
+  { code: "WST", country: "Samoa", rate: 0.0286 },
   { code: "XAF", country: "Unknown Country", rate: 6.1457 },
   { code: "XAG", country: "Unknown Country", rate: 0.0002 },
   { code: "XAU", country: "Unknown Country", rate: 0.0000 },
@@ -183,4 +183,4 @@ export const exchangeRates: CurrencyData[] = [
   { code: "ZWL", country: "Zimbabwe", rate: 3.2200 },
 ];
 
-export const lastUpdated = "2026-12-19 19:34:05 UTC";
+export const lastUpdated = "2026-12-20 03:57:08 UTC";
