@@ -1,4 +1,4 @@
-// Generated on 2026-12-24 21:04:05 UTC
+// Generated on 2026-12-25 04:57:05 UTC
 // This file contains exchange rates for various currencies relative to INR, along with their corresponding countries.
 
 export interface CurrencyData {
@@ -9,7 +9,7 @@ export interface CurrencyData {
 
 export const exchangeRates: CurrencyData[] = [
   { code: "AED", country: "United Arab Emirates", rate: 0.0367 },
-  { code: "AFN", country: "Afghanistan", rate: 0.6649 },
+  { code: "AFN", country: "Afghanistan", rate: 0.6650 },
   { code: "ALL", country: "Albania", rate: 0.8380 },
   { code: "AMD", country: "Armenia", rate: 3.5719 },
   { code: "ANG", country: "Netherlands Antilles", rate: 0.0179 },
@@ -78,7 +78,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "INR", country: "India", rate: 0.9286 },
   { code: "IQD", country: "Iraq", rate: 15.1592 },
   { code: "IRR", country: "Iran", rate: 20323.3350 },
-  { code: "ISK", country: "Iceland", rate: 1.2682 },
+  { code: "ISK", country: "Iceland", rate: 1.2680 },
   { code: "JEP", country: "Jersey", rate: 0.0078 },
   { code: "JMD", country: "Jamaica", rate: 1.5865 },
   { code: "JOD", country: "Jordan", rate: 0.0071 },
@@ -104,8 +104,8 @@ export const exchangeRates: CurrencyData[] = [
   { code: "MDL", country: "Moldova", rate: 0.1877 },
   { code: "MGA", country: "Madagascar", rate: 46.3726 },
   { code: "MKD", country: "North Macedonia", rate: 0.5747 },
-  { code: "MMK", country: "Myanmar (Burma)", rate: 21.0001 },
-  { code: "MNT", country: "Mongolia", rate: 36.2331 },
+  { code: "MMK", country: "Myanmar (Burma)", rate: 21.0008 },
+  { code: "MNT", country: "Mongolia", rate: 36.2764 },
   { code: "MOP", country: "Macau", rate: 0.0807 },
   { code: "MRU", country: "Mauritania", rate: 0.4081 },
   { code: "MUR", country: "Mauritius", rate: 0.4743 },
@@ -145,7 +145,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "SLL", country: "Sierra Leone (Old Currency)", rate: 209.6950 },
   { code: "SOS", country: "Somalia", rate: 5.7147 },
   { code: "SRD", country: "Suriname", rate: 0.3740 },
-  { code: "SSP", country: "Unknown Country", rate: 60.4894 },
+  { code: "SSP", country: "Unknown Country", rate: 60.4949 },
   { code: "STD", country: "São Tomé and Príncipe", rate: 206.9798 },
   { code: "STN", country: "Unknown Country", rate: 0.2292 },
   { code: "SVC", country: "El Salvador", rate: 0.0875 },
@@ -166,7 +166,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "UZS", country: "Uzbekistan", rate: 120.6790 },
   { code: "VES", country: "Unknown Country", rate: 9.3875 },
   { code: "VND", country: "Vietnam", rate: 259.9250 },
-  { code: "VUV", country: "Vanuatu", rate: 1.2350 },
+  { code: "VUV", country: "Vanuatu", rate: 1.2342 },
   { code: "WST", country: "Samoa", rate: 0.0285 },
   { code: "XAF", country: "Unknown Country", rate: 6.1249 },
   { code: "XAG", country: "Unknown Country", rate: 0.0002 },
@@ -183,4 +183,4 @@ export const exchangeRates: CurrencyData[] = [
   { code: "ZWL", country: "Zimbabwe", rate: 3.2200 },
 ];
 
-export const lastUpdated = "2026-12-24 21:04:05 UTC";
+export const lastUpdated = "2026-12-25 04:57:05 UTC";
