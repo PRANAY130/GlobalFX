@@ -1,4 +1,4 @@
-// Generated on 2026-12-25 15:30:07 UTC
+// Generated on 2026-12-25 21:08:06 UTC
 // This file contains exchange rates for various currencies relative to INR, along with their corresponding countries.
 
 export interface CurrencyData {
@@ -59,7 +59,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "FJD", country: "Fiji", rate: 0.0232 },
   { code: "FKP", country: "Falkland Islands", rate: 0.0078 },
   { code: "GBP", country: "United Kingdom", rate: 0.0078 },
-  { code: "GEL", country: "Georgia", rate: 0.0258 },
+  { code: "GEL", country: "Georgia", rate: 0.0259 },
   { code: "GGP", country: "Guernsey", rate: 0.0078 },
   { code: "GHS", country: "Ghana", rate: 0.1202 },
   { code: "GIP", country: "Gibraltar", rate: 0.0078 },
@@ -137,7 +137,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "SAR", country: "Saudi Arabia", rate: 0.0376 },
   { code: "SBD", country: "Solomon Islands", rate: 0.0814 },
   { code: "SCR", country: "Seychelles", rate: 0.1454 },
-  { code: "SDG", country: "Sudan", rate: 6.0147 },
+  { code: "SDG", country: "Sudan", rate: 6.0150 },
   { code: "SEK", country: "Sweden", rate: 0.1048 },
   { code: "SGD", country: "Singapore", rate: 0.0130 },
   { code: "SHP", country: "Saint Helena", rate: 0.0078 },
@@ -176,11 +176,11 @@ export const exchangeRates: CurrencyData[] = [
   { code: "XDR", country: "Unknown Country", rate: 0.0071 },
   { code: "XOF", country: "West African CFA Franc (XOF)", rate: 6.1249 },
   { code: "XPF", country: "CFP Franc", rate: 1.1154 },
-  { code: "YER", country: "Yemen", rate: 2.3652 },
+  { code: "YER", country: "Yemen", rate: 2.3653 },
   { code: "ZAR", country: "South Africa", rate: 0.1772 },
-  { code: "ZMK", country: "Zambia (Old Currency)", rate: 90.0119 },
+  { code: "ZMK", country: "Zambia (Old Currency)", rate: 90.0120 },
   { code: "ZMW", country: "Zambia", rate: 0.2272 },
   { code: "ZWL", country: "Zimbabwe", rate: 3.2200 },
 ];
 
-export const lastUpdated = "2026-12-25 15:30:07 UTC";
+export const lastUpdated = "2026-12-25 21:08:06 UTC";
