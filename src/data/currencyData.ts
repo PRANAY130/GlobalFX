@@ -1,4 +1,4 @@
-// Generated on 2027-01-01 05:44:11 UTC
+// Generated on 2027-01-01 16:25:08 UTC
 // This file contains exchange rates for various currencies relative to INR, along with their corresponding countries.
 
 export interface CurrencyData {
@@ -59,7 +59,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "FJD", country: "Fiji", rate: 0.0233 },
   { code: "FKP", country: "Falkland Islands", rate: 0.0079 },
   { code: "GBP", country: "United Kingdom", rate: 0.0079 },
-  { code: "GEL", country: "Georgia", rate: 0.0258 },
+  { code: "GEL", country: "Georgia", rate: 0.0259 },
   { code: "GGP", country: "Guernsey", rate: 0.0079 },
   { code: "GHS", country: "Ghana", rate: 0.1177 },
   { code: "GIP", country: "Gibraltar", rate: 0.0079 },
@@ -77,7 +77,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "IMP", country: "Isle of Man", rate: 0.0079 },
   { code: "INR", country: "India", rate: 0.9361 },
   { code: "IQD", country: "Iraq", rate: 15.1605 },
-  { code: "IRR", country: "Iran", rate: 20323.3349 },
+  { code: "IRR", country: "Iran", rate: 20323.3350 },
   { code: "ISK", country: "Iceland", rate: 1.2798 },
   { code: "JEP", country: "Jersey", rate: 0.0079 },
   { code: "JMD", country: "Jamaica", rate: 1.5841 },
@@ -104,8 +104,8 @@ export const exchangeRates: CurrencyData[] = [
   { code: "MDL", country: "Moldova", rate: 0.1870 },
   { code: "MGA", country: "Madagascar", rate: 46.2873 },
   { code: "MKD", country: "North Macedonia", rate: 0.5828 },
-  { code: "MMK", country: "Myanmar (Burma)", rate: 20.9996 },
-  { code: "MNT", country: "Mongolia", rate: 36.3293 },
+  { code: "MMK", country: "Myanmar (Burma)", rate: 21.0006 },
+  { code: "MNT", country: "Mongolia", rate: 36.2888 },
   { code: "MOP", country: "Macau", rate: 0.0808 },
   { code: "MRU", country: "Mauritania", rate: 0.4093 },
   { code: "MUR", country: "Mauritius", rate: 0.4675 },
@@ -137,7 +137,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "SAR", country: "Saudi Arabia", rate: 0.0376 },
   { code: "SBD", country: "Solomon Islands", rate: 0.0814 },
   { code: "SCR", country: "Seychelles", rate: 0.1378 },
-  { code: "SDG", country: "Sudan", rate: 6.0150 },
+  { code: "SDG", country: "Sudan", rate: 6.0149 },
   { code: "SEK", country: "Sweden", rate: 0.1066 },
   { code: "SGD", country: "Singapore", rate: 0.0130 },
   { code: "SHP", country: "Saint Helena", rate: 0.0078 },
@@ -145,7 +145,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "SLL", country: "Sierra Leone (Old Currency)", rate: 209.6950 },
   { code: "SOS", country: "Somalia", rate: 5.7151 },
   { code: "SRD", country: "Suriname", rate: 0.3739 },
-  { code: "SSP", country: "Unknown Country", rate: 60.5321 },
+  { code: "SSP", country: "Unknown Country", rate: 60.5144 },
   { code: "STD", country: "São Tomé and Príncipe", rate: 206.9798 },
   { code: "STN", country: "Unknown Country", rate: 0.2314 },
   { code: "SVC", country: "El Salvador", rate: 0.0875 },
@@ -166,7 +166,7 @@ export const exchangeRates: CurrencyData[] = [
   { code: "UZS", country: "Uzbekistan", rate: 122.8681 },
   { code: "VES", country: "Unknown Country", rate: 9.3875 },
   { code: "VND", country: "Vietnam", rate: 260.3000 },
-  { code: "VUV", country: "Vanuatu", rate: 1.2342 },
+  { code: "VUV", country: "Vanuatu", rate: 1.2356 },
   { code: "WST", country: "Samoa", rate: 0.0283 },
   { code: "XAF", country: "Unknown Country", rate: 6.2206 },
   { code: "XAG", country: "Unknown Country", rate: 0.0002 },
@@ -176,11 +176,11 @@ export const exchangeRates: CurrencyData[] = [
   { code: "XDR", country: "Unknown Country", rate: 0.0071 },
   { code: "XOF", country: "West African CFA Franc (XOF)", rate: 6.2206 },
   { code: "XPF", country: "CFP Franc", rate: 1.1266 },
-  { code: "YER", country: "Yemen", rate: 2.3653 },
+  { code: "YER", country: "Yemen", rate: 2.3652 },
   { code: "ZAR", country: "South Africa", rate: 0.1804 },
-  { code: "ZMK", country: "Zambia (Old Currency)", rate: 90.0121 },
+  { code: "ZMK", country: "Zambia (Old Currency)", rate: 90.0120 },
   { code: "ZMW", country: "Zambia", rate: 0.2237 },
   { code: "ZWL", country: "Zimbabwe", rate: 3.2200 },
 ];
 
-export const lastUpdated = "2027-01-01 05:44:11 UTC";
+export const lastUpdated = "2027-01-01 16:25:08 UTC";
